@@ -1,7 +1,4 @@
+use std::path::Path;
 use zip::ZipWriter;
 
-pub mod write;
-
-pub fn ent() {
-
-}
+pub mod zipbomb;
